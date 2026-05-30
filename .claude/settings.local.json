@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Proyecto db_Final 2026 Ciclo V\\\\Afawear\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(ConvertTo-Csv -NoTypeInformation)",
+      "Bash(Out-String)",
+      "PowerShell(New-Item *)",
+      "Bash(npx tsc *)",
+      "Bash(npx vite *)",
+      "Bash(node_modules/.bin/vite build *)",
+      "Bash(node_modules\\\\.bin\\\\tsc --noEmit --project tsconfig.app.json)",
+      "Bash(./node_modules/.bin/tsc --noEmit --project tsconfig.app.json)",
+      "Bash(npm list *)",
+      "Bash(node check-images.mjs)",
+      "WebFetch(domain:unsplash.com)",
+      "Bash(node fix-images-v2.mjs)",
+      "Bash(node -e ' *)",
+      "Bash(node verify-final.mjs)",
+      "Bash(Remove-Item check-images.mjs, fix-images.mjs, fix-images-v2.mjs, verify-final.mjs -Force)",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "Bash(npm run *)"
+    ]
+  }
+}
